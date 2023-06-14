@@ -3,7 +3,7 @@
 
 1. Clone the [doc_review_automation](https://github.com/hotlanta/doc_review_automation) repository, for example, to `C:\git\`.
 
-2. In Oxygen XML Author 24.x+, go to **Windows > Configure Toolbars** to add the **Associate Schema** option.
+2. In Oxygen XML Author 24.x+ (25.x), go to **Windows > Configure Toolbars** to add the **Associate Schema** option.
 
    ![add_sch_oa_1](https://github.com/hotlanta/doc_review_automation/blob/main/images/add_schematron_rule_oxygenauth.png)
 
