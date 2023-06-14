@@ -49,11 +49,13 @@
 
 Available rule sets:
 
-- `master_schematron_rules.sch`
+- `master_schematron_rules.sch`-> This includes all of the individual rules listed below.
 
 Available rules:
 
 - `broken_links_anchor.sch`
+- `checks_list_complete_sentence.sch`
+- `col_widths_proportional.sch`
 - `duplicate_dita_topic_ref.sch`
 - `enforce-comma.sch`
 - `enforce-fig-and-table-title.sch`
@@ -62,8 +64,9 @@ Available rules:
 - `enforce-numbers.sch`
 - `enforce-sentence-case.sch`
 - `enforce-shortdesc.sch`
-- `t75-inline-whitespace.sch`
 - `scalefit.sch`
+- `t75-inline-whitespace.sch`
+- `xref_weblink_checks.sch`
 
 # Validation error example
 
